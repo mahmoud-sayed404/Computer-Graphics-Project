@@ -26,3 +26,12 @@ The project demonstrates basic graphics, animation, and keyboard interaction.
 - GLUT (freeglut recommended)
 - C++ compiler (g++)
 
+## Team Members
+- Mahmoud Mohamed Sayed  
+- Marwan Mohamed Nabil  
+- Marwan Ayman Sayed  
+- Nourhan Ashour  
+- Heba Mahmoud Hendawy  
+- Heba Hazem  
+- Nada AbdelFattah  
+- Hadeer Hesham 
